@@ -1,6 +1,6 @@
 Welcome to the Spinmob Crimson wiki!
 
-This repository is far from complete, and will be updated A LOT over the next few months (until at least September 2017). The Wiki will also be incomplete, but much of it is already helpful.
+Here you can find information about how to get a new Crimson to talk to a (Linux) host computer, and how to get its data streaming into python. For best results, we recommend running through the sections listed to the right in order.
 
 Cheers,
 Jack
